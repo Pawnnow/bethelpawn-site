@@ -231,6 +231,28 @@ footer{background:#040a10;border-top:2px solid var(--gold);padding:50px 20px 0}
 .mobile-nav .mn-cta{color:var(--gold)!important}
 .mobile-nav-phone{display:block;background:var(--gold);color:var(--navy);text-align:center;padding:16px;font-family:'Oswald',sans-serif;font-size:18px;font-weight:700;letter-spacing:1px;margin-top:20px}
 @media(max-width:800px){.hamburger{display:flex}.nav-phone{display:none}.nav-inner{padding-left:150px}.topbar-inner{padding-left:150px}.logo-wrap{padding:5px 8px;min-height:70px}.logo-wrap img{height:65px!important}}
+/* ===== SHARED MOBILE RULES (same on every page) ===== */
+@media(max-width:800px){
+.topbar{padding:6px 0}
+.topbar-inner{padding:0 12px 0 118px!important;justify-content:flex-end;gap:6px 12px}
+.topbar-left{gap:12px}
+.topbar-left span:nth-child(1),.topbar-left span:nth-child(3){display:none}
+.nav-inner{padding-left:118px!important}
+.logo-wrap{padding:4px 8px!important;min-height:0!important}
+.logo-wrap img{height:60px!important}
+.hero-ov,.ph-ov{background:linear-gradient(to top,rgba(8,15,26,0.9) 0%,rgba(8,15,26,0.6) 50%,rgba(8,15,26,0.1) 100%)!important}
+.hero{min-height:480px}
+.page-hero{min-height:300px}
+}
+@media(max-width:520px){
+.topbar-left{display:none}
+.topbar-right{gap:8px}
+.btn-quote,.btn-call{padding:8px 12px;font-size:11px}
+.ph-sub{font-size:13px;letter-spacing:1px}
+}
+@media(max-width:800px){.vi{padding:40px 20px}}
+@media(max-width:520px){.ac p{display:none}.ac h3{font-size:14px}.ac-ov{padding:12px}.rg{grid-template-columns:1fr}}
+/* ===== END SHARED MOBILE RULES ===== */
 </style>
 </head>
 <body>
@@ -531,35 +553,6 @@ footer{background:#040a10;border-top:2px solid var(--gold);padding:50px 20px 0}
           <tr><td>Tuesday – Friday</td><td>10:00 AM – 5:00 PM</td></tr>
           <tr><td>Saturday</td><td>10:00 AM – 2:00 PM</td></tr>
           <tr><td>Sunday – Monday</td><td>Closed</td></tr>
-        </table>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section style="background:#080f1a;padding:0" aria-labelledby="map-h">
-  <div style="display:grid;grid-template-columns:1fr 1fr">
-    <div style="position:relative;min-height:380px">
-      <iframe title="Bethel Pawn location — 119 W. Plane St, Bethel, OH 45106" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3097.3894!2d-84.0834!3d38.9508!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x884066f6b8a4b5b3%3A0xabc123!2sBethel%20Pawn%2C%20119%20W%20Plane%20St%2C%20Bethel%2C%20OH%2045106!5e0!3m2!1sen!2sus!4v1715000000000!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="width:100%;height:100%;min-height:380px;border:0;display:block"></iframe>
-    </div>
-    <div style="padding:60px 50px;background:var(--navy2)">
-      <div class="eye">Come See Us</div>
-      <h2 id="map-h" style="font-family:'Oswald',sans-serif;font-size:clamp(28px,3vw,42px);font-weight:700;text-transform:uppercase;color:var(--white);line-height:1.05">Visit <span style="color:var(--gold)">Bethel Pawn</span></h2>
-      <div class="bar"></div>
-      <div style="margin-bottom:20px">
-        <div style="font-family:'Oswald',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:6px">Address</div>
-        <p style="font-size:15px;color:var(--light);line-height:1.7">119 West Plane St<br>Bethel, OH 45106</p>
-      </div>
-      <div style="margin-bottom:20px">
-        <div style="font-family:'Oswald',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:6px">Phone</div>
-        <a href="tel:5134274705" style="font-size:18px;color:var(--gold);font-family:'Oswald',sans-serif;font-weight:600;letter-spacing:1px">(513) 427-4705</a>
-      </div>
-      <div>
-        <div style="font-family:'Oswald',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:8px">Store Hours</div>
-        <table style="width:100%;border-collapse:collapse">
-          <tr><td style="padding:4px 0;font-size:14px;color:var(--light);width:140px">Tuesday – Friday</td><td style="padding:4px 0;font-size:14px;color:var(--text)">10:00 AM – 5:00 PM</td></tr>
-          <tr><td style="padding:4px 0;font-size:14px;color:var(--light)">Saturday</td><td style="padding:4px 0;font-size:14px;color:var(--text)">10:00 AM – 2:00 PM</td></tr>
-          <tr><td style="padding:4px 0;font-size:14px;color:rgba(255,255,255,0.3)">Sunday – Monday</td><td style="padding:4px 0;font-size:14px;color:rgba(255,255,255,0.3)">Closed</td></tr>
         </table>
       </div>
     </div>

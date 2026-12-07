@@ -129,6 +129,28 @@ footer{background:#040a10;border-top:2px solid var(--gold);padding:50px 20px 0}
 .mobile-nav .mn-cta{color:var(--gold)!important}
 .mobile-nav-phone{display:block;background:var(--gold);color:var(--navy);text-align:center;padding:16px;font-family:'Oswald',sans-serif;font-size:18px;font-weight:700;letter-spacing:1px;margin-top:20px}
 @media(max-width:800px){.nav-links{display:none}.hamburger{display:flex}.nav-phone{display:none}.nav-inner{padding-left:150px}.topbar-inner{padding-left:150px}.logo-wrap{padding:5px 8px;min-height:70px}.logo-wrap img{height:65px!important}}
+/* ===== SHARED MOBILE RULES (same on every page) ===== */
+@media(max-width:800px){
+.topbar{padding:6px 0}
+.topbar-inner{padding:0 12px 0 118px!important;justify-content:flex-end;gap:6px 12px}
+.topbar-left{gap:12px}
+.topbar-left span:nth-child(1),.topbar-left span:nth-child(3){display:none}
+.nav-inner{padding-left:118px!important}
+.logo-wrap{padding:4px 8px!important;min-height:0!important}
+.logo-wrap img{height:60px!important}
+.hero-ov,.ph-ov{background:linear-gradient(to top,rgba(8,15,26,0.9) 0%,rgba(8,15,26,0.6) 50%,rgba(8,15,26,0.1) 100%)!important}
+.hero{min-height:480px}
+.page-hero{min-height:300px}
+}
+@media(max-width:520px){
+.topbar-left{display:none}
+.topbar-right{gap:8px}
+.btn-quote,.btn-call{padding:8px 12px;font-size:11px}
+.ph-sub{font-size:13px;letter-spacing:1px}
+}
+@media(max-width:800px){.vi{padding:40px 20px}}
+@media(max-width:520px){.ac p{display:none}.ac h3{font-size:14px}.ac-ov{padding:12px}.rg{grid-template-columns:1fr}}
+/* ===== END SHARED MOBILE RULES ===== */
 </style>
 </head>
 <body>
