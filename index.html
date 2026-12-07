@@ -109,10 +109,15 @@ section{padding:80px 20px}
 .bl h2{font-family:'Oswald',sans-serif;font-size:clamp(32px,4vw,50px);font-weight:700;text-transform:uppercase;line-height:1;color:var(--white)}
 .bl h2 span{color:var(--gold);display:block}
 .bl p{color:var(--text);font-size:14px;line-height:1.6;margin:16px 0 24px}
-.blist{display:grid;grid-template-columns:repeat(2,1fr);gap:2px}
-.bi{background:var(--navy2);border:1px solid rgba(200,146,42,0.15);padding:14px 18px;font-family:'Oswald',sans-serif;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:var(--white);display:flex;align-items:center;gap:10px;transition:border-color 0.2s}
-.bi:hover{border-color:var(--gold)}
-.bi:before{content:'';width:8px;height:8px;background:var(--gold);border-radius:50%;flex-shrink:0}
+.bgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;list-style:none;margin:0;padding:0}
+.bc{position:relative;overflow:hidden;aspect-ratio:4/3;display:block;text-decoration:none;background:var(--navy2)}
+.bc img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;transition:transform 0.4s}
+.bc:hover img,.bc:focus-visible img{transform:scale(1.05)}
+.bc:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.bc-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(5,10,18,0.9) 0%,rgba(5,10,18,0.6) 22%,rgba(5,10,18,0) 45%);display:flex;align-items:flex-end;padding:12px}
+.bc h3{font-family:'Oswald',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--white);line-height:1.2}
+@media(max-width:800px){.bgrid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:520px){.bgrid{grid-template-columns:repeat(2,1fr)}.bc h3{font-size:13px}}
 .quote-sec{background:var(--navy2);border-top:3px solid var(--gold)}
 .qg{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
 .ql h2{font-family:'Oswald',sans-serif;font-size:clamp(28px,4vw,44px);font-weight:700;text-transform:uppercase;color:var(--white);line-height:1.05}
@@ -421,18 +426,20 @@ footer{background:#040a10;border-top:2px solid var(--gold);padding:50px 20px 0}
         <p>Top dollar for quality items. No appointment needed — just walk in.</p>
         <a href="#quote" class="btn-p">Get a Quote</a>
       </div>
-      <div class="blist" role="list" aria-label="Items we are buying today">
-        <div class="bi" role="listitem">Handguns &amp; Rifles</div>
-        <div class="bi" role="listitem">Gold &amp; Silver Jewelry</div>
-        <div class="bi" role="listitem">Milwaukee Tools</div>
-        <div class="bi" role="listitem">DeWalt &amp; Snap-On</div>
-        <div class="bi" role="listitem">Laptops &amp; Tablets</div>
-        <div class="bi" role="listitem">PlayStation &amp; Xbox</div>
-        <div class="bi" role="listitem">Ammo &amp; Accessories</div>
-        <div class="bi" role="listitem">Diamond Rings</div>
-        <div class="bi" role="listitem">Guitars &amp; Amps</div>
-        <div class="bi" role="listitem">Hunting &amp; Archery Gear</div>
-      </div>
+      <ul class="bgrid" aria-label="Items we are buying today">
+        <li><a href="sell-firearms.html" class="bc"><img src="buy-handguns.jpg" alt="Revolver handgun" loading="lazy"><div class="bc-ov"><h3>Handguns &amp; Ammo</h3></div></a></li>
+        <li><a href="sell-firearms.html" class="bc"><img src="buy-rifles.jpg" alt="Semi-automatic rifle" loading="lazy"><div class="bc-ov"><h3>Rifles &amp; Shotguns</h3></div></a></li>
+        <li><a href="sell-sporting.html" class="bc"><img src="buy-hunting.jpg" alt="Hunting crossbow with scope" loading="lazy"><div class="bc-ov"><h3>Hunting &amp; Archery</h3></div></a></li>
+        <li><a href="jewelry.html" class="bc"><img src="Gold.jpg" alt="Gold and silver jewelry" loading="lazy"><div class="bc-ov"><h3>Gold &amp; Silver Jewelry</h3></div></a></li>
+        <li><a href="sell-tools.html" class="bc"><img src="buy-impact.jpg.jpg" alt="Milwaukee cordless impact wrench" loading="lazy"><div class="bc-ov"><h3>Milwaukee Tools</h3></div></a></li>
+        <li><a href="sell-tools.html" class="bc"><img src="buy-dewalt.jpg" alt="DeWalt circular saw" loading="lazy"><div class="bc-ov"><h3>DeWalt &amp; Snap-On</h3></div></a></li>
+        <li><a href="sell-electronics.html" class="bc"><img src="buy-laptops.jpg" alt="Laptop computer" loading="lazy"><div class="bc-ov"><h3>Laptops</h3></div></a></li>
+        <li><a href="sell-electronics.html" class="bc"><img src="buy-appleproducts.jpg" alt="iPad, iPhone and Apple Watch" loading="lazy"><div class="bc-ov"><h3>iPhones, iPads &amp; Apple Watch</h3></div></a></li>
+        <li><a href="sell-videogames.html" class="bc"><img src="buy-gamingconsoles.jpg" alt="Xbox controller and console" loading="lazy"><div class="bc-ov"><h3>PlayStation &amp; Xbox</h3></div></a></li>
+        <li><a href="sell-electronics.html" class="bc"><img src="buy-cameras.jpg" alt="Canon digital camera and lens" loading="lazy"><div class="bc-ov"><h3>Cameras &amp; Lenses</h3></div></a></li>
+        <li><a href="sell-electronics.html" class="bc"><img src="buy-bluetoothspeakers.jpg" alt="JBL Bluetooth speaker" loading="lazy"><div class="bc-ov"><h3>Bluetooth Speakers &amp; Audio</h3></div></a></li>
+        <li><a href="sell-instruments.html" class="bc"><img src="musical-instruments.jpg" alt="Guitars and musical instruments" loading="lazy"><div class="bc-ov"><h3>Guitars &amp; Amps</h3></div></a></li>
+      </ul>
     </div>
   </div>
 </section>
