@@ -144,6 +144,12 @@ footer{background:#040a10;border-top:2px solid var(--gold);padding:50px 20px 0}
 .mobile-nav .mn-cta{color:var(--gold)!important}
 .mobile-nav-phone{display:block;background:var(--gold);color:var(--navy);text-align:center;padding:16px;font-family:'Oswald',sans-serif;font-size:18px;font-weight:700;letter-spacing:1px;margin-top:20px}
 @media(max-width:800px){.nav-links{display:none}.hamburger{display:flex}.nav-phone{display:none}.nav-inner{padding-left:150px}.topbar-inner{padding-left:150px}.logo-wrap{padding:5px 8px;min-height:70px}.logo-wrap img{height:65px!important}}
+/* ===== SHARED FORM RULES ===== */
+.hp{position:absolute;left:-5000px}
+.form-status{margin-top:14px;padding:12px 14px;border-radius:4px;font-size:14px;font-weight:600;display:none}
+.form-status.ok{display:block;background:rgba(46,160,67,0.15);border:1px solid #2ea043;color:#d8f5de}
+.form-status.err{display:block;background:rgba(204,34,34,0.15);border:1px solid var(--brand-red);color:#ffd9d9}
+/* ===== END SHARED FORM RULES ===== */
 /* ===== SHARED MOBILE RULES (same on every page) ===== */
 @media(max-width:800px){
 .topbar{padding:6px 0}
@@ -318,14 +324,19 @@ footer{background:#040a10;border-top:2px solid var(--gold);padding:50px 20px 0}
       <div class="contact-form-wrap">
         <h2>Send Us a <span>Message</span></h2>
         <p class="form-sub">Have a question about an item, want a quote, or just want to know if we buy something specific? Send us a message and we'll get back to you quickly.</p>
-        <form class="qform" action="#" method="post" aria-label="Contact form" onsubmit="return false;">
+        <form class="qform" action="https://api.web3forms.com/submit" method="POST" novalidate aria-label="Contact form">
+        <input type="hidden" name="access_key" value="BETHEL-WEB3FORMS-KEY">
+        <input type="hidden" name="subject" value="New message from the Bethel Pawn website (contact)">
+        <input type="hidden" name="from_name" value="Bethel Pawn website">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
           <div class="frow">
-            <div class="fg"><label class="fl" for="nm">Your Name</label><input type="text" id="nm" name="name" class="fi" placeholder="John Smith" autocomplete="name"></div>
-            <div class="fg"><label class="fl" for="ph">Phone Number</label><input type="tel" id="ph" name="phone" class="fi" placeholder="(513) 555-0100" autocomplete="tel"></div>
+            <div class="fg"><label class="fl" for="nm">Your Name</label><input type="text" id="nm" name="name" required class="fi" placeholder="John Smith" autocomplete="name"></div>
+            <div class="fg"><label class="fl" for="ph">Phone Number</label><input type="tel" id="ph" name="phone" required class="fi" placeholder="(513) 555-0100" autocomplete="tel"></div>
           </div>
           <div class="fg"><label class="fl" for="em">Email Address</label><input type="email" id="em" name="email" class="fi" placeholder="you@email.com" autocomplete="email"></div>
           <div class="fg"><label class="fl" for="subj">Subject</label>
-            <select id="subj" name="subject" class="fs">
+            <select id="subj" name="topic" required class="fs">
               <option value="">Select one</option>
               <option value="pawn">I want to pawn an item</option>
               <option value="sell">I want to sell an item</option>
@@ -335,8 +346,9 @@ footer{background:#040a10;border-top:2px solid var(--gold);padding:50px 20px 0}
               <option value="other">Other question</option>
             </select>
           </div>
-          <div class="fg"><label class="fl" for="msg">Message</label><textarea id="msg" name="message" class="fta" placeholder="Tell us what you're looking for or describe your item..."></textarea></div>
+          <div class="fg"><label class="fl" for="msg">Message</label><textarea id="msg" name="message" required class="fta" placeholder="Tell us what you're looking for or describe your item..."></textarea></div>
           <button type="submit" class="bsub">Send Message →</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
 
@@ -376,5 +388,6 @@ footer{background:#040a10;border-top:2px solid var(--gold);padding:50px 20px 0}
     </div>
   </div>
 </footer>
+<script src="forms.js" defer></script>
 </body>
 </html>
