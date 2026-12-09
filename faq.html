@@ -117,6 +117,14 @@ footer{background:#040a10;border-top:2px solid var(--gold);padding:50px 20px 0}
 .mobile-nav .mn-cta{color:var(--gold)!important}
 .mobile-nav-phone{display:block;background:var(--gold);color:var(--navy);text-align:center;padding:16px;font-family:'Oswald',sans-serif;font-size:18px;font-weight:700;letter-spacing:1px;margin-top:20px}
 @media(max-width:800px){.nav-links{display:none}.hamburger{display:flex}.nav-phone{display:none}.nav-inner{padding-left:150px}.topbar-inner{padding-left:150px}.logo-wrap{padding:5px 8px;min-height:70px}.logo-wrap img{height:65px!important}}
+/* ===== SHARED MESSENGER BUTTON ===== */
+.msgr{position:fixed;right:20px;bottom:20px;z-index:90;display:flex;align-items:center;gap:8px;background:linear-gradient(135deg,#00B2FF,#006AFF);color:#fff;text-decoration:none;font-family:'Oswald',sans-serif;font-size:15px;letter-spacing:1px;text-transform:uppercase;padding:12px 18px 12px 14px;border-radius:30px;box-shadow:0 4px 14px rgba(0,0,0,0.35);transition:transform 0.2s}
+.msgr:hover,.msgr:focus-visible{transform:scale(1.05);color:#fff}
+.msgr:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.msgr svg{width:26px;height:26px;flex-shrink:0}
+@media(max-width:520px){.msgr{right:14px;bottom:14px;padding:13px;border-radius:50%}.msgr span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}}
+@media print{.msgr{display:none}}
+/* ===== END SHARED MESSENGER BUTTON ===== */
 /* ===== SHARED MOBILE RULES (same on every page) ===== */
 @media(max-width:800px){
 .topbar{padding:6px 0}
@@ -260,5 +268,6 @@ footer{background:#040a10;border-top:2px solid var(--gold);padding:50px 20px 0}
 function tFaq(el){var o=el.classList.contains('open');document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open');i.setAttribute('aria-expanded','false');});if(!o){el.classList.add('open');el.setAttribute('aria-expanded','true');}}
 document.querySelectorAll('.faq-item').forEach(function(el){el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tFaq(el);}});});
 </script>
+<a class="msgr" href="https://m.me/61567283977455" target="_blank" rel="noopener" aria-label="Message Bethel Pawn on Facebook Messenger (opens in new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2C6.36 2 2 6.13 2 11.7c0 2.91 1.19 5.44 3.14 7.17.16.14.26.35.27.57l.05 1.78c.02.57.6.94 1.12.71l1.99-.88c.17-.07.36-.09.53-.04.91.25 1.89.39 2.9.39 5.64 0 10-4.13 10-9.7S17.64 2 12 2zm6 7.46-2.93 4.67c-.47.73-1.47.92-2.17.4l-2.34-1.75a.6.6 0 0 0-.72 0l-3.16 2.4c-.42.32-.97-.18-.69-.63l2.93-4.67c.47-.73 1.47-.92 2.17-.4l2.34 1.75c.21.16.51.16.72 0l3.16-2.4c.42-.32.97.18.69.63z"/></svg><span>Message us</span></a>
 </body>
 </html>
