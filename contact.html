@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bethelpawn.com/contact.html">
 <link rel="canonical" href="https://bethelpawn.com/contact.html">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"PawnShop","name":"Bethel Pawn","url":"https://bethelpawn.com","telephone":"+15134274705","address":{"@type":"PostalAddress","streetAddress":"119 West Plane St","addressLocality":"Bethel","addressRegion":"OH","postalCode":"45106","addressCountry":"US"},"openingHours":["Tu-Fr 10:00-17:00","Sa 10:00-14:00"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"PawnShop","name":"Bethel Pawn","url":"https://bethelpawn.com","telephone":"+15134274705","email":"betheleastside@gmail.com","address":{"@type":"PostalAddress","streetAddress":"119 West Plane St","addressLocality":"Bethel","addressRegion":"OH","postalCode":"45106","addressCountry":"US"},"openingHours":["Tu-Fr 10:00-17:00","Sa 10:00-14:00"]}</script>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
@@ -149,6 +149,7 @@ footer{background:#040a10;border-top:2px solid var(--gold);padding:50px 20px 0}
 .form-status{margin-top:14px;padding:12px 14px;border-radius:4px;font-size:14px;font-weight:600;display:none}
 .form-status.ok{display:block;background:rgba(46,160,67,0.15);border:1px solid #2ea043;color:#d8f5de}
 .form-status.err{display:block;background:rgba(204,34,34,0.15);border:1px solid var(--brand-red);color:#ffd9d9}
+.form-note{margin-top:10px;font-size:13px;line-height:1.5;color:var(--text)}.form-note a{color:var(--gold)}
 /* ===== END SHARED FORM RULES ===== */
 /* ===== SHARED MESSENGER BUTTON ===== */
 .msgr{position:fixed;right:20px;bottom:20px;z-index:90;display:flex;align-items:center;gap:8px;background:linear-gradient(135deg,#00B2FF,#006AFF);color:#fff;text-decoration:none;font-family:'Oswald',sans-serif;font-size:15px;letter-spacing:1px;text-transform:uppercase;padding:12px 18px 12px 14px;border-radius:30px;box-shadow:0 4px 14px rgba(0,0,0,0.35);transition:transform 0.2s}
@@ -305,8 +306,16 @@ footer{background:#040a10;border-top:2px solid var(--gold);padding:50px 20px 0}
             <div>
               <h3>Phone</h3>
               <a href="tel:5134274705" style="font-size:18px;font-family:'Oswald',sans-serif;font-weight:600;letter-spacing:1px">(513) 427-4705</a>
-              <p style="margin-top:4px;font-size:13px">We answer during business hours</p>
+              <p style="margin-top:4px;font-size:13px">Landline &mdash; we answer during business hours (we can't receive texts)</p>
             </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">✉️</div>
+            <div>
+              <h3>Email &amp; Messenger</h3>
+              <a href="mailto:betheleastside@gmail.com" style="font-size:15px;font-weight:600;word-break:break-all">betheleastside@gmail.com</a>
+              <p style="margin-top:4px;font-size:13px">Or <a href="https://m.me/61567283977455" target="_blank" rel="noopener">message us on Facebook Messenger</a></p>
+</div>
           </div>
           <div class="info-card">
             <div class="info-icon" aria-hidden="true">🕐</div>
@@ -340,9 +349,9 @@ footer{background:#040a10;border-top:2px solid var(--gold);padding:50px 20px 0}
 
           <div class="frow">
             <div class="fg"><label class="fl" for="nm">Your Name</label><input type="text" id="nm" name="name" required class="fi" placeholder="John Smith" autocomplete="name"></div>
-            <div class="fg"><label class="fl" for="ph">Phone Number</label><input type="tel" id="ph" name="phone" required class="fi" placeholder="(513) 555-0100" autocomplete="tel"></div>
+            <div class="fg"><label class="fl" for="ph">Phone Number <span style="text-transform:none;opacity:.7">(optional)</span></label><input type="tel" id="ph" name="phone" class="fi" placeholder="(513) 555-0100" autocomplete="tel"></div>
           </div>
-          <div class="fg"><label class="fl" for="em">Email Address</label><input type="email" id="em" name="email" class="fi" placeholder="you@email.com" autocomplete="email"></div>
+          <div class="fg"><label class="fl" for="em">Email Address</label><input type="email" id="em" name="email" required class="fi" placeholder="you@email.com" autocomplete="email"></div>
           <div class="fg"><label class="fl" for="subj">Subject</label>
             <select id="subj" name="topic" required class="fs">
               <option value="">Select one</option>
@@ -357,6 +366,7 @@ footer{background:#040a10;border-top:2px solid var(--gold);padding:50px 20px 0}
           <div class="fg"><label class="fl" for="msg">Message</label><textarea id="msg" name="message" required class="fta" placeholder="Tell us what you're looking for or describe your item..."></textarea></div>
           <button type="submit" class="bsub">Send Message →</button>
         <p class="form-status" role="status" aria-live="polite"></p>
+        <p class="form-note">We reply by email or a phone call. Our shop phone is a landline and can't receive texts &mdash; for a quick chat, <a href="https://m.me/61567283977455" target="_blank" rel="noopener">message us on Facebook Messenger</a>.</p>
         </form>
       </div>
 
@@ -388,7 +398,7 @@ footer{background:#040a10;border-top:2px solid var(--gold);padding:50px 20px 0}
       <div class="fc"><h4>Company</h4><ul><li><a href="about.html">Our Story</a></li><li><a href="about.html">Meet the Team</a></li><li><a href="faq.html">FAQs</a></li><li><a href="vault.html">The Pawn Vault</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
     </div>
     <div class="fbot">
-      <p>© 2026 Bethel Pawn &nbsp;·&nbsp; 119 W. Plane St, Bethel, OH 45106 &nbsp;·&nbsp; (513) 427-4705</p>
+      <p>© 2026 Bethel Pawn &nbsp;·&nbsp; 119 W. Plane St, Bethel, OH 45106 &nbsp;·&nbsp; (513) 427-4705 &nbsp;·&nbsp; <a href="mailto:betheleastside@gmail.com">betheleastside@gmail.com</a></p>
       <div class="fbr">
         <span class="ffl-txt">Licensed Pawnbroker &nbsp;·&nbsp; FFL #4-31-0339 &nbsp;·&nbsp; Clermont County, Ohio</span>
         <span class="fcr">Site by <a href="https://pawngorillas.com" target="_blank" rel="noopener">Pawn Gorillas</a></span>

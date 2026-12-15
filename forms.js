@@ -12,7 +12,7 @@
     form.addEventListener('submit',function(e){
       e.preventDefault();
       var missing=Array.prototype.filter.call(form.querySelectorAll('[required]'),function(f){return !f.value.trim()});
-      if(missing.length){show('Please fill in your name, phone, and a short description so we can help you.',false);missing[0].focus();return}
+      if(missing.length){show('Please fill in your name, email, and a short description so we can help you.',false);missing[0].focus();return}
       var key=form.querySelector('[name=access_key]');
       if(!key||key.value.indexOf('-KEY')!==-1){show('Online requests are not connected yet. Please call us at '+PHONE+'.',false);return}
       if(btn){btn.disabled=true;btn.textContent='Sending…'}
