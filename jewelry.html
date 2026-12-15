@@ -68,8 +68,8 @@ footer{background:#040a10;border-top:2px solid var(--gold);padding:50px 20px 0}
 .ffl-txt,.fcr{font-size:12px;color:rgba(255,255,255,0.35)}
 .fcr a{color:var(--gold)}
 .page-hero{position:relative;min-height:380px;display:flex;align-items:flex-end;overflow:hidden}
-.ph-bg{position:absolute;inset:0;background-image:url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=1600&q=80');background-size:cover;background-position:center;opacity:0.85}
-.ph-ov{position:absolute;inset:0;background:linear-gradient(to right,rgba(8,15,26,0.88) 52%,rgba(8,15,26,0.1))}
+.ph-bg{position:absolute;inset:0;background-image:url('jewelry-hero.jpg');background-size:cover;background-position:center;opacity:1}
+.ph-ov{position:absolute;inset:0;background:linear-gradient(to right,rgba(8,15,26,0.88) 0%,rgba(8,15,26,0.8) 42%,rgba(8,15,26,0.45) 64%,rgba(8,15,26,0.08) 88%,rgba(8,15,26,0) 100%)}
 .ph-content{position:relative;max-width:1280px;margin:0 auto;padding:40px 20px 60px;width:100%}
 .breadcrumb{font-family:'Oswald',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.45);margin-bottom:14px}
 .breadcrumb a{color:var(--gold)}
@@ -165,6 +165,8 @@ footer{background:#040a10;border-top:2px solid var(--gold);padding:50px 20px 0}
 @media(max-width:800px){.vi{padding:40px 20px}}
 @media(max-width:520px){.ac p{display:none}.ac h3{font-size:14px}.ac-ov{padding:12px}.rg{grid-template-columns:1fr}}
 /* ===== END SHARED MOBILE RULES ===== */
+/* jewelry header: bright ring holders need a stronger tint on phones */
+@media(max-width:800px){.ph-ov{background:linear-gradient(to top,rgba(8,15,26,0.92) 0%,rgba(8,15,26,0.78) 60%,rgba(8,15,26,0.55) 100%)!important}}
 </style>
 </head>
 <body>
