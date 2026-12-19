@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /google-setup.html
+Disallow: /_template.html
+Disallow: /TEMPLATE-GUIDE.txt
+
+Sitemap: https://bethelpawn.com/sitemap.xml
